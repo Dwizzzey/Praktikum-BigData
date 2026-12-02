@@ -1,0 +1,5 @@
+v1
+{"path":"file:///home/Grimmer/praktikum-bigdata/tugas10_stream/batch_1.csv","timestamp":1794236273955,"batchId":0}
+{"path":"file:///home/Grimmer/praktikum-bigdata/tugas10_stream/batch_2.csv","timestamp":1794236280306,"batchId":0}
+{"path":"file:///home/Grimmer/praktikum-bigdata/tugas10_stream/batch_3.csv","timestamp":1794236286849,"batchId":0}
+{"path":"file:///home/Grimmer/praktikum-bigdata/tugas10_stream/batch_tugas_4.csv","timestamp":1794236293169,"batchId":0}

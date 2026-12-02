@@ -1,0 +1,5 @@
+v1
+{"path":"file:///home/Grimmer/praktikum-bigdata/tugas10_output/part-00000-e225cfa9-f5a3-48ca-9469-2e7208d5eb54-c000.snappy.parquet","size":1837,"isDir":false,"modificationTime":1794236295645,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/Grimmer/praktikum-bigdata/tugas10_output/part-00001-27614dea-c9b8-421e-aee0-ba7a86265f50-c000.snappy.parquet","size":1795,"isDir":false,"modificationTime":1794236295645,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/Grimmer/praktikum-bigdata/tugas10_output/part-00002-07c7bbbc-fba1-4926-81e2-ff873a5d7dc4-c000.snappy.parquet","size":1777,"isDir":false,"modificationTime":1794236295645,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///home/Grimmer/praktikum-bigdata/tugas10_output/part-00003-5b4599a8-00e2-4da5-ac86-610521257f1b-c000.snappy.parquet","size":1834,"isDir":false,"modificationTime":1794236295645,"blockReplication":1,"blockSize":33554432,"action":"add"}
